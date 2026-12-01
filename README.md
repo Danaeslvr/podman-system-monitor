@@ -1,6 +1,6 @@
 # Containerized system and network monitor
 
-A lightweight web dashboard built with python ( Flask and psutil ) and containerized using podman. It monitors real-time CPU , RAM, Disk and Network I/O metrics inside and isolated Linux container.
+A lightweight web dashboard built with python ( Flask and psutil ) and containerized using podman. It monitors real-time CPU , RAM, Disk and Network I/O metrics inside an isolated Linux container.
 
 ## Tech stack
 * **Python 3.11** (Flask, psutil)
