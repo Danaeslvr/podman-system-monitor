@@ -16,4 +16,4 @@ podman run -d -p 5000:5000 --name monitor-app my-sys-monitor
 
 3. **Open in browser:**
 Navigate to 'http://localhost:5000'
-```
+
