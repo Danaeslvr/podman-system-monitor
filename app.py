@@ -13,7 +13,7 @@ def stats():
     return f"""
     <html>
     <head>
-         <meta https-equiv="refresh" content="3">
+         <meta http-equiv="refresh" content="3">
          <style>
              body {{ font-family: Arial, sans-serif; background: #1e1e1e; color: #f0f0f0; padding: 30px; }}
              .card {{ background: #2d2d2d; padding: 20px; border-radius: 8px; max-width: 400px; }}
