@@ -5,7 +5,8 @@ A lightweight web dashboard built with python ( Flask and psutil ) and container
 ## Tech stack
 * **Python 3.11** (Flask, psutil)
 * **Podman** (Rootless container engine)
-
+## Live Demo (Red Hat Openshift)
+Deployed on Red Hat Openshift Developer Sandbox: https://podman-system-monitor-git-danaeslvr-dev.apps.rm2.thpm.p1.openshiftapps.com/
 ## How to run
 1. **Clone the repository and enter the folder:**
    git clone https://github.com && cd podman-system-monitor
