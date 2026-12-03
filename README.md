@@ -7,13 +7,15 @@ A lightweight web dashboard built with python ( Flask and psutil ) and container
 * **Podman** (Rootless container engine)
 
 ## How to run
+1. **Clone the repository and enter the folder:**
+   git clone https://github.com && cd podman-system-monitor
 
-1. **Build the container image:**
+2. **Build the container image:**
 podman build -t my-sys-monitor .
 
-2. **Run the container:**
+3. **Run the container:**
 podman run -d -p 5000:5000 --name monitor-app my-sys-monitor
 
-3. **Open in browser:**
+4. **Open in browser:**
 Navigate to 'http://localhost:5000'
 
